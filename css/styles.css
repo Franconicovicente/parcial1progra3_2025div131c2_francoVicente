@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Reinicie todos los padding y margin xq no se estaban reiniciando bien */
+
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+:root {
+    --color-boton: #08CB00;
+    --fuente-letras: "Ubuntu", sans-serif;
+}
+
+.card-producto img {
+  width: 150px;   
+  height: auto;   
+}
+
+#listaFrutas {
+    display: flex;
+    flex-wrap: wrap;       
+    gap: 20px;              
+    padding: 20px;
+    justify-content: center; 
+    height: 50%;
+}
+
+.card-producto {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #ffffff;
+    border-radius: 0.1rem;
+    padding: 0.6rem;
+    width: 200px;           /* ancho fijo para cada tarjeta */
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.card-producto img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.1rem;
+}
+
+.card-producto button {
+    background-color: var(--color-boton);
+    border: none;
+    border-radius: 1rem;
+    padding: 0.8rem;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+header {
+    background-color: var(--color-boton);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.9rem;
+    margin: 0;
+    color: white;
+    font-family: var(--fuente-letras);
+    font-weight: 600
+    ;
+}
+
+input {
+    padding: 0.3rem;
+    border-radius: 0.1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+
+button {
+    background-color: var(--color-boton);
+    border-radius: 0.3rem;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-family: var(--fuente-letras);
+    font-weight: 700;
+}
+
+#ordenBotones {
+    display: flex;
+    justify-content: space-around;
+    border-radius: 0.3rem;
+
+}
+
+#seccionCarrito {
+    height: 40%;
+}
+
+#seccionCarrito h2 {
+    display: flex;
+    justify-content: space-around;
+    font-family: var(--fuente-letras);
+    font-weight: 900;
+}
+
+#seccionCarrito li {
+    display: flex;
+    justify-content: space-evenly; 
+    align-items: center;            
+    padding: 5px 10px;            
+    margin-bottom: 5px;            
+
+}
+
+#seccionCarrito li button {
+    background-color: #d31500;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#totalCarrito {
+    display: flex;
+    justify-content: flex-end;
+    font-family: var(--fuente-letras);
+    font-weight: 1000;
+}
+
+#vaciarCarro {
+    background-color: #d31500;
+    border-radius: 5px;
+}
+
+
+
